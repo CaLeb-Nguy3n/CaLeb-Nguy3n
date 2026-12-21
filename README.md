@@ -5,7 +5,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 404f8ff CaLeb-Nguy3n / main — feat: customize profile cards from EmBeHocCode template (21 Dec 2026 22:52 GMT+7). 4dd1734 neyuki-lang/neyuki — fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (#150) (21 Dec 2026 20:40 GMT+7). d560e78 neyuki-lang/neyuki — fix(llvm): gate Linux TLS linker libs on net/http and widen json docs/tests (#156) (21 Dec 2026 20:40 GMT+7). df01f98 neyuki-lang/neyuki — feat(fs): add fs.writeBuffer for VM and native builds (#160) (21 Dec 2026 20:40 GMT+7). 8941461 neyuki / feat/fs-write-buffer — feat(fs): add fs.writeBuffer for VM and native builds (20 Dec 2026 22:55 GMT+7). c352ddc neyuki / feat/llvm-native-data-formats — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (20 Dec 2026 18:29 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/vibe-dark.svg"><img width="49%" src="profile/cards/vibe-light.svg" alt="Space and vibe — HOME: Vietnam · UTC+7, DAILY OS: macOS &amp; Linux, FLOW: Late-night vibe coding, SWEET SPOT: Small &amp; mid-sized builds"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/mindset-dark.svg"><img width="49%" src="profile/cards/mindset-light.svg" alt="How I roll — Build whatever genuinely feels fun. Keep things fast, clean &amp; lightweight. Small crews, indie energy, zero ego. Follow curiosity, skip the noise"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 489dd69 CaLeb-Nguy3n / main — feat: add rainy-night amber theme, vibe/mindset bento, rhythm chart, … (22 Dec 2026 06:33 GMT+7). 404f8ff CaLeb-Nguy3n / main — feat: customize profile cards from EmBeHocCode template (21 Dec 2026 22:52 GMT+7). 4dd1734 neyuki-lang/neyuki — fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (#150) (21 Dec 2026 20:40 GMT+7). d560e78 neyuki-lang/neyuki — fix(llvm): gate Linux TLS linker libs on net/http and widen json docs/tests (#156) (21 Dec 2026 20:40 GMT+7). df01f98 neyuki-lang/neyuki — feat(fs): add fs.writeBuffer for VM and native builds (#160) (21 Dec 2026 20:40 GMT+7). 8941461 neyuki / feat/fs-write-buffer — feat(fs): add fs.writeBuffer for VM and native builds (20 Dec 2026 22:55 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -15,6 +20,10 @@
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 68, PRs 46, Issues 0, Stars 8, Repos 12. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Languages by repository bytes — HTML 29%, JavaScript 22%, Kotlin 16%, Java 10%, C 5%, Other 18%"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 28/366d · Avg 4.5/day. Peak weekday: Sun (33). Peak month: Nov (60)."></picture>
 </p>
 
 <p align="center">
@@ -32,14 +41,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaLeb-Nguy3n/esp8266-deauther"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img align="top" width="49%" src="profile/cards/project-3-light.svg" alt="esp8266-deauther (SECURITY TOOL) — Vietnamese-localized ESP8266 Deauther v2.6.1 tuned for ESP-01 and 1MB flash modules. Role: Port &amp; localization. Stack: C, C++, Python, Web UI. Status: 100% VN Web GUI &amp; CLI."></picture></a><br>
-  <a href="https://github.com/CaLeb-Nguy3n/esp8266-deauther"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-3-action-1-light.svg" alt="esp8266-deauther — GitHub"></picture></a><a href="https://github.com/CaLeb-Nguy3n/esp8266-deauther#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-3-action-2-light.svg" alt="esp8266-deauther — Docs"></picture></a>
+  <a href="https://github.com/CaLeb-Nguy3n/esp8266-deauther"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img align="top" width="99%" src="profile/cards/project-3-light.svg" alt="esp8266-deauther (SECURITY TOOL) — Vietnamese-localized ESP8266 Deauther v2.6.1 tuned for ESP-01 and 1MB flash modules. Role: Port &amp; localization. Stack: C, C++, Python, Web UI. Status: 100% VN Web GUI &amp; CLI."></picture></a><br>
+  <a href="https://github.com/CaLeb-Nguy3n/esp8266-deauther"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-action-1-dark.svg"><img align="top" width="49.5%" src="profile/cards/project-3-action-1-light.svg" alt="esp8266-deauther — GitHub"></picture></a><a href="https://github.com/CaLeb-Nguy3n/esp8266-deauther#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-action-2-dark.svg"><img align="top" width="49.5%" src="profile/cards/project-3-action-2-light.svg" alt="esp8266-deauther — Docs"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaLeb-Nguy3n"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img width="23%" src="profile/cards/link-1-light.svg" alt="GitHub"></picture></a>
+  <a href="https://github.com/CaLeb-Nguy3n"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img width="100%" src="profile/cards/link-1-light.svg" alt="GitHub — https://github.com/CaLeb-Nguy3n"></picture></a>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" src="profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" src="profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date. quiet nights, warm light, doing what I enjoy."></picture>
 </p>
