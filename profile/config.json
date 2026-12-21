@@ -6,6 +6,21 @@
   "portfolio": "https://github.com/CaLeb-Nguy3n",
   "timeZone": "Asia/Ho_Chi_Minh",
   "stack": ["Rust", "C", "Python", "Lua", "Qt", "Linux"],
+  "vibe": {
+    "tagline": "quiet nights, warm light, doing what I enjoy.",
+    "items": [
+      { "label": "HOME", "value": "Vietnam · UTC+7" },
+      { "label": "DAILY OS", "value": "macOS & Linux" },
+      { "label": "FLOW", "value": "Late-night vibe coding" },
+      { "label": "SWEET SPOT", "value": "Small & mid-sized builds" }
+    ]
+  },
+  "mindset": [
+    "Build whatever genuinely feels fun",
+    "Keep things fast, clean & lightweight",
+    "Small crews, indie energy, zero ego",
+    "Follow curiosity, skip the noise"
+  ],
   "projects": [
     {
       "name": "neyuki",

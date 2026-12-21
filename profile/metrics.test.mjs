@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { languageShares, streaks } from './metrics.mjs';
+import { languageShares, monthlyMomentum, streaks, weekdayRhythm } from './metrics.mjs';
 
 const empty = { count: 0, start: null, end: null };
 const day = (date, count = 1) => ({ date, count });
@@ -44,4 +44,23 @@ test('sample covers a full contiguous year and fills the 100-cell grid', async (
     assert.equal(level === 0, count === 0);
   });
   assert.equal(languageShares(sample.languages).reduce((sum, s) => sum + s.percent, 0), 100);
+});
+
+test('weekday rhythm and monthly momentum summarize contribution calendars accurately', () => {
+  const days = [
+    { date: '2026-01-05', count: 3 }, // Monday
+    { date: '2026-01-12', count: 2 }, // Monday
+    { date: '2026-02-01', count: 7 }, // Sunday
+    { date: '2026-02-02', count: 0 }, // Monday
+  ];
+  const week = weekdayRhythm(days);
+  assert.equal(week.length, 7);
+  assert.deepEqual(week[0], { label: 'Mon', count: 5 });
+  assert.deepEqual(week[6], { label: 'Sun', count: 7 });
+  const mom = monthlyMomentum(days, 12);
+  assert.equal(mom.total, 12);
+  assert.equal(mom.activeDays, 3);
+  assert.equal(mom.totalDays, 4);
+  assert.equal(mom.avgPerActive, 4);
+  assert.deepEqual(mom.peak, { key: '2026-02', label: 'Feb', count: 7 });
 });

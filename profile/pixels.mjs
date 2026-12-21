@@ -20,8 +20,8 @@ const font = {
 export function nameGrid(name,p) {
   const letters = name.toUpperCase().normalize('NFD').replace(/\p{Mark}/gu,'').replaceAll('Đ','D');
   if (!/^[A-Z0-9 ]{1,8}$/.test(letters)) throw new Error('Use 1 to 8 letters or digits for the pixel name.');
-  const cols = Math.max(27,letters.length*6+1), step = Math.floor(816/cols);
-  const left = 826 - cols*step/2, top = 185 - 7*step/2;
+  const cols = Math.max(29,letters.length*6+1), step = Math.floor(816/cols);
+  const left = 830 - cols*step/2, top = 198 - 7*step/2;
   const start = (cols-(letters.length*6-1))/2;
   let seed = 246;
   const random = () => ((seed = (Math.imul(seed,1664525)+1013904223)>>>0)/2**32);
@@ -40,8 +40,6 @@ export function nameGrid(name,p) {
     graph += motion(column,.012*x,'rise');
     if (lights) lit += motion(lights,.34+x/cols*1.14);
   }
-  // Move the highlight across the actual square shapes, keeping the gutters
-  // clear. Both ends rest outside the grid during the build and clear phases.
   const sweep=`<defs>
 <clipPath id="name-cells">${mask}</clipPath>
 <linearGradient id="white-glint" x1="0" y1="0" x2="1" y2=".28">
@@ -60,7 +58,7 @@ export function nameGrid(name,p) {
  30%,31%,64%,65%{transform:translateX(1080px)}
 }
 </style>
-<g clip-path="url(#name-cells)"><rect id="name-glint" x="164" y="70" width="246" height="226" fill="url(#white-glint)"/></g>`;
+<g clip-path="url(#name-cells)"><rect id="name-glint" x="164" y="80" width="246" height="226" fill="url(#white-glint)"/></g>`;
   return graph + `<g fill="${p.cells[3]}">${lit}</g>` + sweep;
 }
 
@@ -72,17 +70,25 @@ const sprites = {
   flame:['...3...','..33...','..333.3','.333333','3333333','333.333','.3...3.','..333..'],
   folder:['333.....','33333333','3......3','33333333','33333333','33333333','33333333'],
   pin:['..333..','.3...3.','3..3..3','3..3..3','.3...3.','..3.3..','...3...'],
-  book:['.............','.44444.44444.','4322234322234','4322234322234','4333234333234','4322234322234','4333234333234','4322234322234','4444433344444','.....444.....'],
-  star:['......4......','......4...3..','..3..434.....','....43334....','...4332334...','4443321233444','...4332334...','....43334....','.....434..3..','..3...4......','......4......'],
-  cloud:['.....4444....','....422234...','...42222334..','.4442222334..','4222222223344','4222244422334','4222444442334','4333344433334','.44444444444.','.....444.....','.....444.....'],
-  game:['..4.......4..','...4.....4...','..444444444..','.43333333334.','4433443443344','4333443443334','4333333333334','4.444444444.4','4.4.......4.4','...44...44...'],
+  terminal:['33333333','3......3','3.3....3','3..3...3','3.3.33.3','3......3','33333333'],
+  compass:['..3333..','.3....3.','3...4..3','3..43..3','3..3...3','.3....3.','..3333..'],
+  pulse:['.....4..','..3..4..','..3.34..','3.3333.3','333..333','.....3..','.....3..'],
+  moon:['..AAA..','.AA....','AA.....','AA.....','AA.....','.AA...A','..AAA..'],
+  coffee:['.33333..','.3333333','.33333.3','.3333333','.33333..','3333333.'],
 };
 export function sprite(name,x,y,unit,p) {
   const rows = sprites[name] ?? sprites.folder;
-  return rows.map((line,j)=>repeat(line.length,i=>line[i]==='.'?'':
-    rect(x+i*unit,y+j*unit,unit,unit,p.cells[Number(line[i])],.45))).join('');
+  return rows.map((line,j)=>repeat(line.length,i=>{
+    const ch = line[i];
+    if (ch==='.') return '';
+    const fill = ch==='A' ? p.amber : p.cells[Number(ch)];
+    return rect(x+i*unit,y+j*unit,unit,unit,fill,.45);
+  })).join('');
 }
 
-export function trail(x,y,p,count=9) {
-  return repeat(count,i=>motion(square(x+i*20,y,14,p.cells[Math.floor(4*i/(count-1))],2),i*.08));
+export function trail(x,y,p,count=9,withAmber=true) {
+  return repeat(count,i=>{
+    const fill = withAmber && i===count-1 ? p.amber : p.cells[Math.floor(4*i/(count-1))];
+    return motion(square(x+i*20,y,14,fill,2),i*.08);
+  });
 }

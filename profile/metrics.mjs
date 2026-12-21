@@ -46,3 +46,42 @@ export function languageShares(languages, limit = 6) {
   for (let i = 0; i < spare; i++) ranked[i].percent++;
   return shares.filter(s => s.percent > 0).map(({ name, percent }) => ({ name, percent }));
 }
+
+const weekdayLabels = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+export function weekdayRhythm(days) {
+  const totals = Array(7).fill(0);
+  for (const { date, count } of days) {
+    const utcDay = new Date(date).getUTCDay();
+    totals[(utcDay + 6) % 7] += count;
+  }
+  return weekdayLabels.map((label, i) => ({ label, count: totals[i] }));
+}
+
+export function monthlyMomentum(days, limit = 12) {
+  const calendar = [...days].sort((a, b) => a.date.localeCompare(b.date));
+  const buckets = new Map();
+  let total = 0;
+  let activeDays = 0;
+  for (const { date, count } of calendar) {
+    const key = date.slice(0, 7);
+    buckets.set(key, (buckets.get(key) ?? 0) + count);
+    total += count;
+    if (count > 0) activeDays++;
+  }
+  const months = [...buckets.entries()]
+    .slice(-limit)
+    .map(([key, count]) => ({
+      key,
+      label: new Date(key + '-01T00:00:00Z').toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }),
+      count,
+    }));
+  const peak = months.reduce((best, item) => item.count > best.count ? item : best, { key: null, label: '-', count: 0 });
+  return {
+    months,
+    peak,
+    activeDays,
+    totalDays: calendar.length,
+    total,
+    avgPerActive: activeDays ? +(total / activeDays).toFixed(1) : 0,
+  };
+}
