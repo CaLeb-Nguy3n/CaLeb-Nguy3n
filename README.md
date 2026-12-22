@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — e5ff75b neyuki / feat/single-instance — feat(os): add os.singleInstance for VM and native builds (22 Dec 2026 19:15 GMT+7). b03de97 neyuki / feat/benchmark-suite — feat(benchmarks): add VM and native performance benchmark suite (22 Dec 2026 19:05 GMT+7). 2c80b1d neyuki-lang/neyuki — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (#159) (22 Dec 2026 14:00 GMT+7). 99fcce5 neyuki / feat/llvm-native-data-formats — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (22 Dec 2026 13:03 GMT+7). 4dd1734 neyuki / feat/llvm-native-data-formats — fix(parser,repl,dap): harden operator precedence, match/for, REPL, an… (21 Dec 2026 20:40 GMT+7). d560e78 neyuki / feat/llvm-native-data-formats — fix(llvm): gate Linux TLS linker libs on net/http and widen json docs… (21 Dec 2026 20:40 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — ce88c48 neyuki-lang/neyuki — feat(benchmarks): add VM and native performance benchmark suite (#180) (23 Dec 2026 00:24 GMT+7). e5ff75b neyuki / feat/single-instance — feat(os): add os.singleInstance for VM and native builds (22 Dec 2026 19:15 GMT+7). b03de97 neyuki / feat/benchmark-suite — feat(benchmarks): add VM and native performance benchmark suite (22 Dec 2026 19:05 GMT+7). 2c80b1d neyuki-lang/neyuki — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (#159) (22 Dec 2026 14:00 GMT+7). 99fcce5 neyuki / feat/llvm-native-data-formats — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (22 Dec 2026 13:03 GMT+7). 4dd1734 neyuki / feat/llvm-native-data-formats — fix(parser,repl,dap): harden operator precedence, match/for, REPL, an… (21 Dec 2026 20:40 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -23,11 +23,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 29/367d · Avg 4.7/day. Peak weekday: Sun (33). Peak month: Dec (62). Commit hour chart uses 71 public commits in Asia/Ho_Chi_Minh; peak hour 20:00 with 13 (58% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 29/367d · Avg 4.7/day. Peak weekday: Sun (33). Peak month: Dec (62). Commit hour chart uses 72 public commits in Asia/Ho_Chi_Minh; peak hour 20:00 with 13 (58% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 50 public pull requests across CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #181 feat(os): add os.singleInstance for VM and native builds (open). neyuki-lang/neyuki #180 feat(benchmarks): add VM and native performance benchmark suite (open). neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (merged). neyuki-lang/neyuki #150 fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (merged)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 50 public pull requests across CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #180 feat(benchmarks): add VM and native performance benchmark suite (merged). neyuki-lang/neyuki #181 feat(os): add os.singleInstance for VM and native builds (open). neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (merged). neyuki-lang/neyuki #150 fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (merged)"></picture>
 </p>
 
 <p align="center">
