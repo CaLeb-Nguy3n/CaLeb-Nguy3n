@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 4dd1734 neyuki-lang/neyuki — fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (#150) (21 Dec 2026 20:40 GMT+7). d560e78 neyuki-lang/neyuki — fix(llvm): gate Linux TLS linker libs on net/http and widen json docs/tests (#156) (21 Dec 2026 20:40 GMT+7). 8941461 neyuki / feat/fs-write-buffer — feat(fs): add fs.writeBuffer for VM and native builds (20 Dec 2026 22:55 GMT+7). c352ddc neyuki / feat/llvm-native-data-formats — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (20 Dec 2026 18:29 GMT+7). b6253d8 neyuki / fix/parser-repl-dap-hardening — fix(parser,repl,dap): harden operator precedence, match/for parsing, … (17 Dec 2026 18:18 GMT+7). 5f1f32e neyuki / fix/llvm-review-followups — fix(llvm): gate TLS linker libs on net/http and widen json docs/tests (17 Dec 2026 18:08 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — e5ff75b neyuki / feat/single-instance — feat(os): add os.singleInstance for VM and native builds (22 Dec 2026 19:15 GMT+7). b03de97 neyuki / feat/benchmark-suite — feat(benchmarks): add VM and native performance benchmark suite (22 Dec 2026 19:05 GMT+7). 2c80b1d neyuki-lang/neyuki — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (#159) (22 Dec 2026 14:00 GMT+7). 99fcce5 neyuki / feat/llvm-native-data-formats — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (22 Dec 2026 13:03 GMT+7). 4dd1734 neyuki / feat/llvm-native-data-formats — fix(parser,repl,dap): harden operator precedence, match/for, REPL, an… (21 Dec 2026 20:40 GMT+7). d560e78 neyuki / feat/llvm-native-data-formats — fix(llvm): gate Linux TLS linker libs on net/http and widen json docs… (21 Dec 2026 20:40 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 72, PRs 46, Issues 0, Stars 8, Repos 12. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 73, PRs 50, Issues 0, Stars 8, Repos 12. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — Kotlin 54%, Python 10%, Go 10%, C 9%, QML 7%, Other 10%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 29/367d · Avg 4.5/day. Peak weekday: Sun (33). Peak month: Nov (60). Commit hour chart uses 69 public commits in Asia/Ho_Chi_Minh; peak hour 20:00 with 13 (59% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 29/367d · Avg 4.7/day. Peak weekday: Sun (33). Peak month: Dec (62). Commit hour chart uses 71 public commits in Asia/Ho_Chi_Minh; peak hour 20:00 with 13 (58% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 46 public pull requests across CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (open). neyuki-lang/neyuki #150 fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (merged). neyuki-lang/neyuki #156 fix(llvm): gate Linux TLS linker libs on net/http and widen json docs/tests (merged). neyuki-lang/neyuki #160 feat(fs): add fs.writeBuffer for VM and native builds (merged)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 50 public pull requests across CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #181 feat(os): add os.singleInstance for VM and native builds (open). neyuki-lang/neyuki #180 feat(benchmarks): add VM and native performance benchmark suite (open). neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (merged). neyuki-lang/neyuki #150 fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 131 (Dec 21, 2025 – Dec 22, 2026). Current streak 3d (Dec 20 – Dec 22, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 136 (Dec 21, 2025 – Dec 22, 2026). Current streak 3d (Dec 20 – Dec 22, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="49%" src="profile/cards/project-1-light.svg" alt="neyuki (SCRIPTING LANG) — A Luau-inspired scripting language with exact integers, built-in bigint, HTTP, SQL and UI. Role: Contributor (fork). Stack: Rust, C, Shell. Status: Active beta fork. Repo: 1 stars · pushed 2026-12-20."></picture></a>
+  <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="49%" src="profile/cards/project-1-light.svg" alt="neyuki (SCRIPTING LANG) — A Luau-inspired scripting language with exact integers, built-in bigint, HTTP, SQL and UI. Role: Contributor (fork). Stack: Rust, C, Shell. Status: Active beta fork. Repo: 1 stars · pushed 2026-12-22."></picture></a>
   <a href="https://github.com/CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img align="top" width="49%" src="profile/cards/project-2-light.svg" alt="end4-dots (DOTFILES) — Custom desktop shell dotfiles adapted for Fedora Asahi Remix on Apple Silicon Linux. Role: Maintainer. Stack: QML, Shell, Python, Lua. Status: Public config. Repo: 1 stars · pushed 2026-11-16."></picture></a><br>
   <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-1-action-1-light.svg" alt="neyuki — GitHub"></picture></a><a href="https://neyuki.cc/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-1-action-2-light.svg" alt="neyuki — Website"></picture></a> <a href="https://github.com/CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-2-action-1-light.svg" alt="end4-dots — GitHub"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-2-action-2-light.svg" alt="end4-dots — Preview soon (unavailable)"></picture>
 </p>
