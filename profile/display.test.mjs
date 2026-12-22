@@ -30,7 +30,7 @@ test('the language focus is explicitly distinguished from repository metrics', (
   const custom=languages(canvas('light'),data,false,{Java:52,'C#':48});
   assert.match(custom.body,/>Focus estimate</);
   assert.match(custom.alt,/Java 52%, C# 48%/);
-  assert.match(languages(canvas('light'),data,false).alt,/repository bytes — PHP 100%/);
+  assert.match(languages(canvas('light'),data,false).alt,/Repository bytes · all owned public repos, including forks — PHP 100%/);
 });
 
 test('the six primary tools fill a centered single row', () => {
