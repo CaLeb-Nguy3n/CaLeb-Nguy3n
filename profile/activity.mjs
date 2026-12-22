@@ -14,7 +14,13 @@ export function recentCommits(...sources) {
   for (const item of sources.flat()) {
     if (!distinct.has(item.sha)) distinct.set(item.sha,item);
   }
-  return [...distinct.values()].sort((a,b)=>b.date.localeCompare(a.date) || a.sha.localeCompare(b.sha)).slice(0,limit);
+  const ordered = [...distinct.values()].sort((a,b)=>b.date.localeCompare(a.date) || a.sha.localeCompare(b.sha));
+  const isProfileRepo = item => {
+    const parts = item.repo.toLowerCase().split('/');
+    return parts.length === 2 && parts[0] === parts[1];
+  };
+  const projects = ordered.filter(item => !isProfileRepo(item));
+  return (projects.length >= limit ? projects : [...projects, ...ordered.filter(isProfileRepo)]).slice(0,limit);
 }
 
 // Read branch histories directly so new work appears before search and events

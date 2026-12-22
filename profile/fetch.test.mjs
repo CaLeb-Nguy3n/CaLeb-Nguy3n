@@ -11,11 +11,12 @@ test('no token exits successfully without a network request', () => {
   assert.match(output, /No GITHUB_TOKEN/);
 });
 
-test('collects all repository and language pages, preserving zero counts and GitHub levels', async () => {
+test('collects repos, own languages, commit hours, featured metadata, and PRs', async () => {
   const page = endCursor => ({ hasNextPage: !!endCursor, endCursor });
   const languages = (name, size, next = null) => ({
     edges: [{ size, node: { name } }], pageInfo: page(next),
   });
+  const recentIso = new Date(Date.now() - 86_400_000).toISOString();
   const responses = [
     { user: {
       followers: { totalCount: 9 },
@@ -27,22 +28,40 @@ test('collects all repository and language pages, preserving zero counts and Git
         ] },
       },
       repositories: {
-        nodes: [{ id: 'one', stargazerCount: 1, languages: languages('CSS', 10, 'L') }],
+        nodes: [{ id: 'one', nameWithOwner: 'example/one', isFork: false, stargazerCount: 1, languages: languages('CSS', 10, 'L') }],
         pageInfo: page('R'),
       },
     } },
     { node: { languages: languages('HTML', 40) } },
     { user: { repositories: {
-      nodes: [{ id: 'two', stargazerCount: 4, languages: languages('CSS', 25) }],
+      nodes: [{ id: 'two', nameWithOwner: 'example/two', isFork: true, stargazerCount: 4, languages: languages('CSS', 25) }],
       pageInfo: page(null),
     } } },
   ];
   const calls = [];
   const profile = await fetchProfile('example', 'test-token', async (url, options) => {
+    if (url.startsWith('https://api.github.com/search/commits?')) {
+      return Response.json({
+        total_count: 2,
+        items: [
+          { sha: 'a'.repeat(40), repository: { full_name: 'example/one', private: false }, author: { login: 'example' }, committer: { login: 'example' }, commit: { message: 'feat: real commit', author: { date: recentIso } } },
+          { sha: 'b'.repeat(40), repository: { full_name: 'example/example', private: false }, author: { login: 'github-actions[bot]' }, committer: { login: 'github-actions[bot]' }, commit: { message: 'chore: refresh profile cards', author: { date: recentIso } } },
+        ],
+      });
+    }
+    if (url.startsWith('https://api.github.com/repos/')) {
+      const name=url.split('/').slice(-2).join('/');
+      return Response.json({ stargazers_count: name.endsWith('neyuki') ? 8 : 2, pushed_at: '2026-01-02T00:00:00Z' });
+    }
+    if (url.startsWith('https://api.github.com/search/issues?')) return Response.json({ total_count: 46, items: [
+      { title: 'Improve parser', user: { login: 'example' }, repository_url: 'https://api.github.com/repos/neyuki-lang/neyuki', number: 12, html_url: 'https://github.com/neyuki-lang/neyuki/pull/12', state: 'closed', updated_at: '2026-01-02T00:00:00Z', pull_request: { merged_at: '2026-01-02T00:00:00Z' } },
+    ] });
     assert.equal(url, 'https://api.github.com/graphql');
     assert.equal(options.headers.Authorization, 'Bearer test-token');
     calls.push(JSON.parse(options.body).variables);
-    return Response.json({ data: responses.shift() });
+    const response=responses.shift();
+    if (response) return Response.json({ data: response });
+    throw new Error('Unexpected REST request in this fixture');
   });
   assert.deepEqual(calls, [
     { login: 'example', after: null, first: true },
@@ -51,8 +70,15 @@ test('collects all repository and language pages, preserving zero counts and Git
   ]);
   assert.deepEqual(profile, {
     username: 'example', totalContributions:6, commits: 11, prs: 3, issues: 0, stars: 5, repos: 2, followers: 9,
-    languages: { CSS: 35, HTML: 40 },
+    languages: { CSS: 35, HTML: 40 }, ownLanguages: { CSS: 10, HTML: 40 }, languageScope: 'own public repos, excluding forks',
     days: [{ date: '2025-01-04', count: 0, level: 0 }, { date: '2025-01-05', count: 6, level: 4 }], recent: [],
+    commitTimes: [{ date: recentIso }],
+    pulls: [{ title: 'Improve parser', repo: 'neyuki-lang/neyuki', number: 12, url: 'https://github.com/neyuki-lang/neyuki/pull/12', state: 'merged', updatedAt: '2026-01-02T00:00:00Z' }], pullCount: 46,
+    featured: [
+      { name: 'CaLeb-Nguy3n/neyuki', stars: 8, pushedAt: '2026-01-02T00:00:00Z' },
+      { name: 'CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix', stars: 2, pushedAt: '2026-01-02T00:00:00Z' },
+      { name: 'CaLeb-Nguy3n/esp8266-deauther', stars: 2, pushedAt: '2026-01-02T00:00:00Z' },
+    ],
   });
 });
 
@@ -79,7 +105,10 @@ test('reads all public branch pages, skipping bots and merging shared history', 
       repositories:{nodes:[repo],pageInfo:pageInfo(null)}}},
     {node:{refs:{nodes:[branch('dev',commit(2),commit(1))],pageInfo:pageInfo(null)}}},
   ];
-  const profile = await fetchProfile('Meow','test-token',async (_,options)=>{
+  const profile = await fetchProfile('Meow','test-token',async (url,options)=>{
+    if (url.startsWith('https://api.github.com/search/commits?')) return Response.json({ total_count: 0, items: [] });
+    if (url.startsWith('https://api.github.com/repos/')) return Response.json({ stargazers_count: 0, pushed_at: '2026-01-02T00:00:00Z' });
+    if (url.startsWith('https://api.github.com/search/issues?')) return Response.json({ total_count: 0, items: [] });
     const {query,variables}=JSON.parse(options.body);
     if (responses.length===2) assert.match(query,/privacy: PUBLIC/);
     else assert.deepEqual(variables,{id:'R',after:'next'});

@@ -37,17 +37,21 @@ export function project({text,p},item,image) {
   lines.forEach((line,i)=>{
     body+=motion(text(x,105+i*27,line,fit(line,right-x,20),p.muted),.2+i*.08,'rise');
   });
-  let y=221;
-  for (const [label,value] of [['ROLE',role],['STACK',stack],['STATUS',status]]) {
+  let y=211;
+  const live=item.live;
+  const pushed=live?.pushedAt ? new Date(live.pushedAt).toISOString().slice(0,10) : null;
+  const liveValue=live ? String(live.stars)+' stars · pushed '+(pushed ?? 'unknown') : null;
+  const rows=[['ROLE',role],['STACK',stack],['STATUS',status],...(liveValue?[['REPO',liveValue]]:[])];
+  for (const [label,value] of rows) {
     const parts=wrap(value,33);
     const labelText=text(x,y,label,17,color);
     const valueText=parts.map((part,i)=>text(224,y+i*23,part,fit(part,right-224,18))).join('');
     body+=motion(labelText+valueText,.52+(y-221)*.003,'rise');
-    y+=35+(parts.length-1)*23;
+    y+=32+(parts.length-1)*23;
   }
-  if (y>349) throw new Error(`Shorten role, stack or status for ${name}.`);
+  if (y>359) throw new Error(`Shorten project details for ${name}.`);
   return {w:630,h:336,frame:outline(p,1,1,370),body,
-    alt:`${name} (${badge}) — ${description} Role: ${role}. Stack: ${stack}. Status: ${status}.`};
+    alt:`${name} (${badge}) — ${description} Role: ${role}. Stack: ${stack}. Status: ${status}.${liveValue?' Repo: '+liveValue+'.':''}`};
 }
 
 export function projectWide({text,p},item,image) {
@@ -65,13 +69,15 @@ export function projectWide({text,p},item,image) {
     body+=motion(text(titleX,118+i*30,line,fit(line,right-titleX,21),p.muted),.2+i*.08,'rise');
   });
   body+=rect(804,40,2,140,p.border);
-  const meta=[['ROLE',role],['STACK',stack],['STATUS',status]];
+  const live=item.live;
+  const pushed=live?.pushedAt ? new Date(live.pushedAt).toISOString().slice(0,10) : null;
+  const meta=[['ROLE',role],['STACK',stack],['STATUS',status],...(live?[['STARS',String(live.stars)+' · PUSHED '+(pushed ?? 'UNKNOWN')]]:[])];
   meta.forEach(([label,value],i)=>{
-    const y=68+i*48;
+    const y=60+i*39;
     body+=motion(text(834,y,label,16,p.cells[4])+text(934,y,value,fit(value,306,19),p.ink),.45+i*.1,'rise');
   });
   return {w:1280,h:214,frame:outline(p,1,1,294,1278),body,
-    alt:`${name} (${badge}) — ${description} Role: ${role}. Stack: ${stack}. Status: ${status}.`};
+    alt:`${name} (${badge}) — ${description} Role: ${role}. Stack: ${stack}. Status: ${status}.${live?' Stars: '+live.stars+', pushed '+(pushed ?? 'unknown')+'.':''}`};
 }
 
 const iconPaths={

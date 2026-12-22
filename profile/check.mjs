@@ -13,10 +13,11 @@ for(let i=0;i<config.projects.length;i+=2) {
   expectedLinks.push(...pair.map(project=>project.actions.find(a=>a.url)?.url).filter(Boolean));
   expectedLinks.push(...pair.flatMap(project=>project.actions.map(a=>a.url)).filter(Boolean));
 }
-expectedLinks.push(...config.links.map(item=>item.url));
+if (config.links.length>1) expectedLinks.push(...config.links.map(item=>item.url));
 assert.deepEqual([...readme.matchAll(/<a href="([^"]+)"><picture>/g)].map(m=>m[1].replaceAll('&amp;','&')),expectedLinks);
 const pictures = [...readme.matchAll(/<picture><source media="\(prefers-color-scheme: dark\)" srcset="profile\/cards\/([\w-]+)-dark.svg"><img(?: align="top")? width="(\d+(?:\.\d+)?)%" src="profile\/cards\/\1-light.svg" alt="([^"]+)"><\/picture>/g)];
-assert.equal(pictures.length,11+config.links.length+3*config.projects.length,'Each image needs both themes and alt text');
+const expectedCards=11+(config.links.length>1?config.links.length:0)+3*config.projects.length+1;
+assert.equal(pictures.length,expectedCards,'Each image needs both themes and alt text');
 assert.deepEqual(files.sort(),pictures.flatMap(([,id])=>[id+'-dark.svg',id+'-light.svg']).sort());
 
 const safeUrls = ['url(#name-cells)','url(#white-glint)','url(#header-clip)','url(#amber-glow)','url(#window-clip)','url(#lamp-cone)','url(#project-logo)'];
@@ -77,12 +78,20 @@ for (const [,id,width] of pictures) {
     }
     assert.doesNotMatch(sanitized,/<(?:script|a|foreignObject|animate|set)\b|(?:\s|:)(?:href|on\w+)\s*=|:hover|@import|url\((?!data:font)/i,file);
     const labels = Array.from(doc.getElementsByTagName('text'),el=>el.textContent);
+    if (id==='about') {
+      assert.ok(!labels.some(label=>label.includes('NIGHT SIGNAL')),file);
+    }
+    if (id==='rhythm') {
+      assert.equal(Array.from(doc.getElementsByTagName('rect')).filter(element=>element.hasAttribute('data-hour')).length,24,file);
+      assert.ok(labels.some(label=>label.startsWith('COMMIT HOURS · UTC+7 ·')),file);
+    }
+    if (id==='spotlight') assert.ok(labels.includes('Open source & PR spotlight'),file);
     if (labels.includes('Sample data')) samples.push(file);
     const raster = await sharp(Buffer.from(svg)).resize({width:250}).png().toBuffer();
     assert.ok(raster.length>200,file);
   }
 }
-const sampleNames = (config.languageFocus?['rhythm','stats','streak']:['languages','rhythm','stats','streak'])
+const sampleNames = (config.languageFocus?['rhythm','spotlight','stats','streak']:['languages','rhythm','spotlight','stats','streak'])
   .flatMap(id=>['dark','light'].map(t=>id+'-'+t+'.svg'));
 if (samples.length || readme.includes('Sample data')) assert.deepEqual(samples.sort(),sampleNames.sort());
 console.log(`Verified ${files.length} standalone SVGs, ${pictures.length} theme pairs and ${expectedLinks.length} linked cards. ${samples.length} SVGs show Sample data.`);

@@ -1,7 +1,7 @@
 import { drawAvatar } from './avatar.mjs';
 import { fit, logo, motion, rect, repeat, square } from './svg.mjs';
 import { nameGrid, sprite, trail } from './pixels.mjs';
-import { activityInsights, languageShares, monthlyMomentum, streaks, weekdayRhythm } from './metrics.mjs';
+import { hourlyActivity, languageShares, monthlyMomentum, pullRequestInsights, streaks, weekdayRhythm } from './metrics.mjs';
 
 const num = n => n.toLocaleString('en-US');
 const title = ({text,p},icon,label) =>
@@ -138,8 +138,7 @@ export function mindset(c,config) {
   const rows = rules.slice(0,4).map((line,i)=>{
     const y = 96 + i*51;
     return motion(
-      rect(34,y,562,42,p.surface,10,` stroke="${p.border}" stroke-width="1.2"`)+
-      rect(48,y+11,5,20,accents[i],2.5)+
+      rect(48,y+11,3,20,accents[i],1.5)+
       text(66,y+27,String(i+1).padStart(2,'0'),16,accents[i])+
       text(102,y+27,line,fit(line,474,17),p.ink),
       .14+i*.11,'rise'
@@ -157,9 +156,7 @@ export function about(c,{username,timeZone},recent) {
   const {text,p} = c;
   const format = new Intl.DateTimeFormat('en-GB',{timeZone,year:'numeric',month:'short',day:'2-digit',
     hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZoneName:'shortOffset'});
-  const insight = activityInsights(recent,timeZone);
-  const signal = insight.total ? `NIGHT SIGNAL ${insight.nightShare}% · PEAK ${String(insight.peakHour.hour).padStart(2,'0')}:00` : '$ git log --all --graph';
-  let body = title(c,'branch','Recent commits') + text(1240,59,signal,18,insight.nightShare >= 50 ? p.amber : p.muted,'end');
+  let body = title(c,'branch','Recent commits') + text(1240,59,'$ git log --all --graph',21,p.muted,'end');
   if (!recent.length) return card(1280,163,'No public commits yet',body+text(38,125,'No public commits yet.',23,p.muted));
   let lines = '', nodes = '';
   const alt = [];
@@ -217,12 +214,13 @@ export function stats(c,data,sample) {
 
 export function languages(c,data,sample,focus) {
   const {p,text} = c;
-  const shares = languageShares(focus ?? data.languages);
+  const shares = languageShares(focus ?? data.ownLanguages ?? data.languages);
   const colors = [p.cells[3],p.cells[4],p.cells[2],p.amber,p.muted,p.ink];
   const grid = shares.flatMap(({percent},i)=>Array(percent).fill(colors[i]));
   const rightMeta = focus ? 'Focus estimate' : sample ? 'Sample data' :
-    shares.length ? `Top: ${shares[0].name} ${shares[0].percent}%` : '';
-  let body = title(c,'grid','Languages') + (rightMeta ? text(594,59,rightMeta,18,p.muted,'end') : '');
+    data.languageScope?.startsWith('own ') ? (shares.length ? `Own · ${shares[0].name} ${shares[0].percent}%` : 'Own repos') :
+    shares.length ? `Incl. forks · ${shares[0].name} ${shares[0].percent}%` : '';
+  let body = title(c,'grid','Languages') + (rightMeta ? text(594,59,rightMeta,17,p.muted,'end') : '');
   body += repeat(100,i=>motion(square(38+i%10*26,110+Math.floor(i/10)*26,22,grid[i]??p.cells[0],4),.05+i*.015));
   if (!shares.length) body+=text(334,241,'No language data',23,p.muted);
   shares.forEach(({name,percent},i)=>{
@@ -230,11 +228,11 @@ export function languages(c,data,sample,focus) {
     body+=motion(square(328,y-16,17,colors[i],3)+text(359,y,name,fit(name,169,22))+
       text(594,y,percent+'%',22,p.ink,'end'),.2+i*.16,'rise');
   });
-  const label=focus?'Estimated personal language focus':'Languages by repository bytes';
+  const label=focus?'Estimated personal language focus':`Repository bytes · ${data.languageScope ?? 'all owned public repos, including forks'}`;
   return card(630,405,label+' — '+(shares.map(s=>s.name+' '+s.percent+'%').join(', ')||'No language data'),body);
 }
 
-export function rhythm(c,data,sample) {
+export function rhythm(c,data,sample,timeZone='Asia/Ho_Chi_Minh') {
   const {p,text} = c;
   const weekdays = weekdayRhythm(data.days);
   const mom = monthlyMomentum(data.days,12);
@@ -243,6 +241,16 @@ export function rhythm(c,data,sample) {
   const peakDay = weekdays.reduce((best,w)=>w.count>best.count?w:best,weekdays[0]);
   const summary = sample ? 'Sample data' : `Active ${mom.activeDays}/${mom.totalDays}d · Avg ${mom.avgPerActive}/day`;
 
+  const hours = hourlyActivity(data.commitTimes ?? [],timeZone);
+  const maxHour = Math.max(...hours,1);
+  const totalHours = hours.reduce((sum,count)=>sum+count,0);
+  const peakHour = hours.reduce((best,count,hour)=>count>best.count?{hour,count}:best,{hour:0,count:0});
+  const hasHourSample = totalHours > 0;
+  const evening = hours.slice(19,24).reduce((sum,n)=>sum+n,0)+hours.slice(0,2).reduce((sum,n)=>sum+n,0);
+  const eveningShare = totalHours ? Math.round(evening/totalHours*100) : 0;
+  const hourSummary = hasHourSample
+    ? `UTC+7 · ${totalHours} commits · peak ${String(peakHour.hour).padStart(2,'0')}:00 · ${eveningShare}% after 19h`
+    : 'UTC+7 · hour sample unavailable';
   let body = title(c,'pulse','Coding rhythm') + text(1240,59,summary,19,p.muted,'end');
   body += text(38,104,'BY WEEKDAY',14,p.cells[4]);
   weekdays.forEach(({label,count},i)=>{
@@ -268,13 +276,67 @@ export function rhythm(c,data,sample) {
     const h = count ? Math.max(10,Math.round(count/maxMonth*102)) : 6;
     const isPeak = count>0 && key===mom.peak.key;
     const fill = !count ? p.cells[0] : isPeak ? p.amber : p.cells[Math.min(4,2+Math.floor(count/maxMonth*2.2))];
-    body += motion(rect(x,236-h,36,h,fill,6),.1+i*.05,'draw');
+    body += motion(rect(x,236-h,36,h,fill,6),.1+i*.05,'rise');
     if (count) body += text(x+18,228-h,String(count),13,isPeak?p.amber:p.muted,'middle');
     body += text(x+18,262,label,14,isPeak?p.amber:p.muted,'middle');
   });
 
-  const alt = `Coding rhythm — ${summary}. Peak weekday: ${peakDay.label} (${peakDay.count}). Peak month: ${mom.peak.label} (${mom.peak.count}).`;
-  return card(1280,294,alt,body);
+  body += rect(38,286,1204,1,p.border)+text(38,316,'COMMIT HOURS · '+hourSummary.toUpperCase(),14,p.cells[4]);
+  hours.forEach((count,hour)=>{
+    const x=58+hour*49;
+    const isPeak = count>0 && count===maxHour;
+    const height=count?Math.max(4,Math.round(count/maxHour*44)):2;
+    body+=motion(rect(x,394-height,29,height,isPeak?p.amber:count?p.cells[3]:p.cells[0],4,` data-hour="${hour}"`),.08+hour*.018,'rise')+
+      (isPeak?text(x+14.5,386-height,String(count),12,p.amber,'middle'):'')+
+      text(x+14.5,418,String(hour).padStart(2,'0'),12,isPeak?p.amber:p.muted,'middle');
+  });
+
+  const alt = `Coding rhythm — ${summary}. Peak weekday: ${peakDay.label} (${peakDay.count}). Peak month: ${mom.peak.label} (${mom.peak.count}). Commit hour chart uses ${totalHours} public commits in ${timeZone}; peak hour ${String(peakHour.hour).padStart(2,'0')}:00 with ${peakHour.count} (${eveningShare}% between 19:00 and 01:59).`;
+  return card(1280,440,alt,body);
+}
+
+export function spotlight(c,data,sample,username='') {
+  const {p,text}=c;
+  const owner=username?username.toLowerCase()+'/':'';
+  const pulls=data.pulls ?? [];
+  const insight=pullRequestInsights(pulls,data.pullCount ?? pulls.length);
+  const upstreamRepos=insight.repos.filter(repo=>!owner || !repo.toLowerCase().startsWith(owner));
+  const sorted=[...pulls].sort((a,b)=>{
+    const au=owner && !a.repo.toLowerCase().startsWith(owner)?0:1;
+    const bu=owner && !b.repo.toLowerCase().startsWith(owner)?0:1;
+    return au-bu || b.updatedAt.localeCompare(a.updatedAt);
+  });
+  const latest=[];
+  const seenTitles=new Set();
+  for (const pull of sorted) {
+    const key=`${pull.state}:${pull.title.toLowerCase()}`;
+    if (seenTitles.has(key)) continue;
+    seenTitles.add(key);
+    latest.push(pull);
+    if (latest.length===4) break;
+  }
+  const repoHeadline=upstreamRepos.length
+    ? upstreamRepos.slice(0,4).join('  ·  ') + (insight.repos.length>upstreamRepos.length ? `  (+${insight.repos.length-upstreamRepos.length} own)` : '')
+    : insight.repos.length ? insight.repos.slice(0,4).join('  ·  ') : 'No public pull requests in this snapshot';
+  let body=title(c,'branch','Open source & PR spotlight')+
+    text(1240,59,sample?'Sample data':`${insight.count} public PRs · ${insight.repos.length} repos`,18,p.muted,'end');
+  body+=text(38,101,shorten(repoHeadline,92),16,p.cells[4]);
+  if (!latest.length) {
+    body+=text(38,148,'No recent open or merged pull requests yet.',18,p.muted);
+  }
+  latest.forEach((pull,index)=>{
+    const y=148+index*46;
+    const state=pull.state==='merged'?p.ok:p.amber;
+    const repoLabel=shorten(pull.repo,24);
+    const titleLabel=shorten(`#${pull.number} ${pull.title}`,62);
+    body+=motion(square(40,y-13,9,state,3)+
+      text(62,y,repoLabel,fit(repoLabel,238,15),p.cells[4])+
+      text(314,y,titleLabel,fit(titleLabel,800,17),p.ink)+
+      text(1240,y,pull.state.toUpperCase(),13,state,'end'),.12+index*.08,'rise');
+  });
+  const alt=`Open source and PR spotlight — ${insight.count} public pull requests across ${insight.repos.join(', ')||'no repositories'}. `+
+    latest.map(pull=>`${pull.repo} #${pull.number} ${pull.title} (${pull.state})`).join('. ');
+  return card(1280,138+Math.max(1,latest.length)*46,alt,body);
 }
 
 const short = date => new Date(date).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});

@@ -87,17 +87,9 @@ export function monthlyMomentum(days, limit = 12) {
 }
 
 export function activityInsights(commits, timeZone = 'UTC') {
-  const formatter = new Intl.DateTimeFormat('en-US', {
-    timeZone, hour: 'numeric', hourCycle: 'h23', weekday: 'short',
-  });
-  const hours = Array(24).fill(0);
+  const hours = hourlyActivity(commits, timeZone);
   const repos = new Map();
   for (const commit of commits ?? []) {
-    const date = new Date(commit.date);
-    if (Number.isNaN(date.valueOf())) continue;
-    const parts = formatter.formatToParts(date);
-    const hour = Number(parts.find(part => part.type === 'hour')?.value);
-    if (Number.isInteger(hour)) hours[hour]++;
     const repo = commit.repo?.split('/').at(-1);
     if (repo) repos.set(repo, (repos.get(repo) ?? 0) + 1);
   }
@@ -106,4 +98,21 @@ export function activityInsights(commits, timeZone = 'UTC') {
   const peakHour = hours.reduce((best, count, hour) => count > best.count ? { hour, count } : best, { hour: 0, count: 0 });
   const focus = [...repos.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
   return { total, night, nightShare: total ? Math.round(night / total * 100) : 0, peakHour, focus: focus ? { name: focus[0], count: focus[1] } : null };
+}
+
+export function hourlyActivity(commits, timeZone = 'UTC') {
+  const formatter = new Intl.DateTimeFormat('en-US', { timeZone, hour: 'numeric', hourCycle: 'h23' });
+  const hours = Array(24).fill(0);
+  for (const commit of commits ?? []) {
+    const date = new Date(commit.date);
+    if (Number.isNaN(date.valueOf())) continue;
+    const hour = Number(formatter.formatToParts(date).find(part => part.type === 'hour')?.value);
+    if (Number.isInteger(hour) && hour >= 0 && hour < 24) hours[hour]++;
+  }
+  return hours;
+}
+
+export function pullRequestInsights(pulls, totalCount = pulls?.length ?? 0) {
+  const repos = new Set((pulls ?? []).map(pull => pull.repo).filter(Boolean));
+  return { count: totalCount, repos: [...repos].sort((a, b) => a.localeCompare(b, 'en')) };
 }

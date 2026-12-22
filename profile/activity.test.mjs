@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { fetchActivity } from './activity.mjs';
+import { fetchActivity, recentCommits } from './activity.mjs';
 
 const user = { login: 'Meow' };
 const sha = n => n.toString(16).padStart(40, '0');
@@ -73,4 +73,12 @@ test('search paginates when the first page does not yield enough human commits',
 
 test('fails on API errors rather than publishing an empty feed', async () => {
   await assert.rejects(fetchActivity('Meow', '', async () => new Response(null, { status: 503 })), /HTTP 503/);
+});
+
+test('recent commits drops profile automation when enough project work exists', () => {
+  const item = (n, repo) => ({ sha: sha(n), repo, date: new Date(n * 1000).toISOString() });
+  const rows = [item(10, 'CaLeb-Nguy3n/CaLeb-Nguy3n'), ...Array.from({ length: 6 }, (_, i) => item(i + 1, 'CaLeb-Nguy3n/project-' + i))];
+  assert.equal(recentCommits(rows).length, 6);
+  assert.ok(recentCommits(rows).every(row => row.repo !== 'CaLeb-Nguy3n/CaLeb-Nguy3n'));
+  assert.equal(recentCommits([rows[0]])[0].repo, 'CaLeb-Nguy3n/CaLeb-Nguy3n');
 });

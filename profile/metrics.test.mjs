@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { activityInsights, languageShares, monthlyMomentum, streaks, weekdayRhythm } from './metrics.mjs';
+import { activityInsights, hourlyActivity, languageShares, monthlyMomentum, pullRequestInsights, streaks, weekdayRhythm } from './metrics.mjs';
 
 const empty = { count: 0, start: null, end: null };
 const day = (date, count = 1) => ({ date, count });
@@ -75,4 +75,17 @@ test('activity insights use the configured timezone and rank repository focus', 
     total: 3, night: 2, nightShare: 67, peakHour: { hour: 23, count: 2 },
     focus: { name: 'neyuki', count: 2 },
   });
+});
+
+test('hourly activity bins timestamps in UTC+7 and always returns 24 buckets', () => {
+  const hours = hourlyActivity([{ date: '2026-01-01T16:30:00Z' }, { date: '2026-01-01T17:10:00Z' }, { date: 'invalid' }], 'Asia/Ho_Chi_Minh');
+  assert.equal(hours.length, 24);
+  assert.equal(hours[23], 1);
+  assert.equal(hours[0], 1);
+  assert.equal(hours.reduce((sum, count) => sum + count, 0), 2);
+});
+
+test('pull request spotlight counts real items and unique upstream repositories', () => {
+  assert.deepEqual(pullRequestInsights([{ repo: 'neyuki-lang/neyuki' }, { repo: 'neyuki-lang/neyuki' }, { repo: 'owner/tool' }]),
+    { count: 3, repos: ['neyuki-lang/neyuki', 'owner/tool'] });
 });
