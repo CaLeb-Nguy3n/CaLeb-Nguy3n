@@ -85,3 +85,25 @@ export function monthlyMomentum(days, limit = 12) {
     avgPerActive: activeDays ? +(total / activeDays).toFixed(1) : 0,
   };
 }
+
+export function activityInsights(commits, timeZone = 'UTC') {
+  const formatter = new Intl.DateTimeFormat('en-US', {
+    timeZone, hour: 'numeric', hourCycle: 'h23', weekday: 'short',
+  });
+  const hours = Array(24).fill(0);
+  const repos = new Map();
+  for (const commit of commits ?? []) {
+    const date = new Date(commit.date);
+    if (Number.isNaN(date.valueOf())) continue;
+    const parts = formatter.formatToParts(date);
+    const hour = Number(parts.find(part => part.type === 'hour')?.value);
+    if (Number.isInteger(hour)) hours[hour]++;
+    const repo = commit.repo?.split('/').at(-1);
+    if (repo) repos.set(repo, (repos.get(repo) ?? 0) + 1);
+  }
+  const total = hours.reduce((sum, count) => sum + count, 0);
+  const night = hours.reduce((sum, count, hour) => sum + (hour >= 22 || hour < 6 ? count : 0), 0);
+  const peakHour = hours.reduce((best, count, hour) => count > best.count ? { hour, count } : best, { hour: 0, count: 0 });
+  const focus = [...repos.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+  return { total, night, nightShare: total ? Math.round(night / total * 100) : 0, peakHour, focus: focus ? { name: focus[0], count: focus[1] } : null };
+}

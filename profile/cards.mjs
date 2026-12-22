@@ -1,7 +1,7 @@
 import { drawAvatar } from './avatar.mjs';
 import { fit, logo, motion, rect, repeat, square } from './svg.mjs';
 import { nameGrid, sprite, trail } from './pixels.mjs';
-import { languageShares, monthlyMomentum, streaks, weekdayRhythm } from './metrics.mjs';
+import { activityInsights, languageShares, monthlyMomentum, streaks, weekdayRhythm } from './metrics.mjs';
 
 const num = n => n.toLocaleString('en-US');
 const title = ({text,p},icon,label) =>
@@ -157,7 +157,9 @@ export function about(c,{username,timeZone},recent) {
   const {text,p} = c;
   const format = new Intl.DateTimeFormat('en-GB',{timeZone,year:'numeric',month:'short',day:'2-digit',
     hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZoneName:'shortOffset'});
-  let body = title(c,'branch','Recent commits') + text(1240,59,'$ git log --all --graph',22,p.muted,'end');
+  const insight = activityInsights(recent,timeZone);
+  const signal = insight.total ? `NIGHT SIGNAL ${insight.nightShare}% · PEAK ${String(insight.peakHour.hour).padStart(2,'0')}:00` : '$ git log --all --graph';
+  let body = title(c,'branch','Recent commits') + text(1240,59,signal,18,insight.nightShare >= 50 ? p.amber : p.muted,'end');
   if (!recent.length) return card(1280,163,'No public commits yet',body+text(38,125,'No public commits yet.',23,p.muted));
   let lines = '', nodes = '';
   const alt = [];

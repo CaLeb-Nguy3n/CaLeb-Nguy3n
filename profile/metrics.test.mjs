@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { languageShares, monthlyMomentum, streaks, weekdayRhythm } from './metrics.mjs';
+import { activityInsights, languageShares, monthlyMomentum, streaks, weekdayRhythm } from './metrics.mjs';
 
 const empty = { count: 0, start: null, end: null };
 const day = (date, count = 1) => ({ date, count });
@@ -63,4 +63,16 @@ test('weekday rhythm and monthly momentum summarize contribution calendars accur
   assert.equal(mom.totalDays, 4);
   assert.equal(mom.avgPerActive, 4);
   assert.deepEqual(mom.peak, { key: '2026-02', label: 'Feb', count: 7 });
+});
+
+test('activity insights use the configured timezone and rank repository focus', () => {
+  const commits = [
+    { repo: 'Meow/neyuki', date: '2026-01-01T16:30:00Z' },
+    { repo: 'Meow/neyuki', date: '2026-01-02T16:45:00Z' },
+    { repo: 'Meow/dots', date: '2026-01-02T04:30:00Z' },
+  ];
+  assert.deepEqual(activityInsights(commits, 'Asia/Ho_Chi_Minh'), {
+    total: 3, night: 2, nightShare: 67, peakHour: { hour: 23, count: 2 },
+    focus: { name: 'neyuki', count: 2 },
+  });
 });
