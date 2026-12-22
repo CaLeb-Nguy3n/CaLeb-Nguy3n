@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 489dd69 CaLeb-Nguy3n / main — feat: add rainy-night amber theme, vibe/mindset bento, rhythm chart, … (22 Dec 2026 06:33 GMT+7). 404f8ff CaLeb-Nguy3n / main — feat: customize profile cards from EmBeHocCode template (21 Dec 2026 22:52 GMT+7). 4dd1734 neyuki-lang/neyuki — fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (#150) (21 Dec 2026 20:40 GMT+7). d560e78 neyuki-lang/neyuki — fix(llvm): gate Linux TLS linker libs on net/http and widen json docs/tests (#156) (21 Dec 2026 20:40 GMT+7). df01f98 neyuki-lang/neyuki — feat(fs): add fs.writeBuffer for VM and native builds (#160) (21 Dec 2026 20:40 GMT+7). 8941461 neyuki / feat/fs-write-buffer — feat(fs): add fs.writeBuffer for VM and native builds (20 Dec 2026 22:55 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 60b2797 CaLeb-Nguy3n / main — feat: surface timezone activity signals (22 Dec 2026 12:16 GMT+7). 489dd69 CaLeb-Nguy3n / main — feat: add rainy-night amber theme, vibe/mindset bento, rhythm chart, … (22 Dec 2026 06:33 GMT+7). 404f8ff CaLeb-Nguy3n / main — feat: customize profile cards from EmBeHocCode template (21 Dec 2026 22:52 GMT+7). 4dd1734 neyuki-lang/neyuki — fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (#150) (21 Dec 2026 20:40 GMT+7). d560e78 neyuki-lang/neyuki — fix(llvm): gate Linux TLS linker libs on net/http and widen json docs/tests (#156) (21 Dec 2026 20:40 GMT+7). df01f98 neyuki-lang/neyuki — feat(fs): add fs.writeBuffer for VM and native builds (#160) (21 Dec 2026 20:40 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 69, PRs 46, Issues 0, Stars 8, Repos 12. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 70, PRs 46, Issues 0, Stars 8, Repos 12. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Languages by repository bytes — HTML 29%, JavaScript 22%, Kotlin 16%, Java 10%, C 5%, Other 18%"></picture>
 </p>
 
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 128 (Dec 21, 2025 – Dec 22, 2026). Current streak 3d (Dec 20 – Dec 22, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 129 (Dec 21, 2025 – Dec 22, 2026). Current streak 3d (Dec 20 – Dec 22, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
 </p>
 
 <p align="center">
