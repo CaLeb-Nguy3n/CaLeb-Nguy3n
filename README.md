@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — b5eaf85 neyuki / feat/single-instance — feat(os): add os.singleInstance for VM and native builds (23 Dec 2026 16:59 GMT+7). c19058a aurelia-ultra-cinematic-bedrock-shader / main — feat: initial release of Aurelia Ultra Cinematic Bedrock Shader v1.1.0 (23 Dec 2026 15:41 GMT+7). ce88c48 neyuki / feat/single-instance — feat(benchmarks): add VM and native performance benchmark suite (#180) (23 Dec 2026 00:24 GMT+7). b03de97 neyuki / feat/benchmark-suite — feat(benchmarks): add VM and native performance benchmark suite (22 Dec 2026 19:05 GMT+7). 2c80b1d neyuki-lang/neyuki — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (#159) (22 Dec 2026 14:00 GMT+7). 99fcce5 neyuki / feat/llvm-native-data-formats — feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (22 Dec 2026 13:03 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 953f33e neyuki-lang/neyuki — feat(os): add os.singleInstance for VM and native builds (#181) (23 Dec 2026 21:42 GMT+7). bd19dac neyuki / feat/single-instance — feat(os): add os.singleInstance for VM and native builds (23 Dec 2026 21:15 GMT+7). c19058a aurelia-ultra-cinematic-bedrock-shader / main — feat: initial release of Aurelia Ultra Cinematic Bedrock Shader v1.1.0 (23 Dec 2026 15:41 GMT+7). 84b14f9 neyuki / main — feat(gc): incremental collection on the VM (#185) (23 Dec 2026 00:41 GMT+7). ce88c48 neyuki / feat/single-instance — feat(benchmarks): add VM and native performance benchmark suite (#180) (23 Dec 2026 00:24 GMT+7). b03de97 neyuki / feat/benchmark-suite — feat(benchmarks): add VM and native performance benchmark suite (22 Dec 2026 19:05 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 75, PRs 52, Issues 0, Stars 8, Repos 13. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 76, PRs 53, Issues 0, Stars 8, Repos 13. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — Kotlin 53%, Python 11%, Go 10%, C 9%, QML 7%, Other 10%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 30/368d · Avg 4.7/day. Peak weekday: Sun (33). Peak month: Dec (67). Commit hour chart uses 73 public commits in Asia/Ho_Chi_Minh; peak hour 20:00 with 13 (58% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 30/368d · Avg 4.8/day. Peak weekday: Sun (33). Peak month: Dec (69). Commit hour chart uses 74 public commits in Asia/Ho_Chi_Minh; peak hour 20:00 with 13 (58% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 52 public pull requests across CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #181 feat(os): add os.singleInstance for VM and native builds (open). neyuki-lang/neyuki #180 feat(benchmarks): add VM and native performance benchmark suite (merged). neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (merged). neyuki-lang/neyuki #150 fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (merged)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 53 public pull requests across CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #181 feat(os): add os.singleInstance for VM and native builds (merged). neyuki-lang/neyuki #180 feat(benchmarks): add VM and native performance benchmark suite (merged). neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (merged). neyuki-lang/neyuki #150 fix(parser,repl,dap): harden operator precedence, match/for, REPL, and DAP (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 141 (Dec 21, 2025 – Dec 23, 2026). Current streak 4d (Dec 20 – Dec 23, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 143 (Dec 21, 2025 – Dec 23, 2026). Current streak 4d (Dec 20 – Dec 23, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
 </p>
 
 <p align="center">
