@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 8b13433 zaloXpose-releases / main — Open-source zaloXpose v2.1.0 (AGPL-3.0, English README) (24 Dec 2026 21:49 GMT+7). fa51156 mc-shader-bedrock-ed / main — Revise README to simplify content (24 Dec 2026 21:38 GMT+7). d02e918 neyuki / feat/llvm-native-ffi — feat(llvm): support @neyuki/ffi in native builds (24 Dec 2026 18:14 GMT+7). 2e79f03 github-badges-test / main — Merge pull request #2 from CaLeb-Nguy3n/yolo-pr (24 Dec 2026 12:30 GMT+7). 276d4bf github-badges-test / main — docs: update README for YOLO achievement (24 Dec 2026 12:30 GMT+7). 3777b64 github-badges-test / main — Initial commit (24 Dec 2026 12:30 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — e301a1a neyuki-lang/neyuki — feat(llvm): support @neyuki/ffi in native builds (#194) (26 Dec 2026 03:28 GMT+7). 8b13433 zaloXpose-releases / main — Open-source zaloXpose v2.1.0 (AGPL-3.0, English README) (24 Dec 2026 21:49 GMT+7). fa51156 mc-shader-bedrock-ed / main — Revise README to simplify content (24 Dec 2026 21:38 GMT+7). d02e918 neyuki / feat/llvm-native-ffi — feat(llvm): support @neyuki/ffi in native builds (24 Dec 2026 18:14 GMT+7). 2e79f03 github-badges-test / main — Merge pull request #2 from CaLeb-Nguy3n/yolo-pr (24 Dec 2026 12:30 GMT+7). 276d4bf github-badges-test / main — docs: update README for YOLO achievement (24 Dec 2026 12:30 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -23,11 +23,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 31/370d · Avg 4.9/day. Peak weekday: Sun (33). Peak month: Dec (79). Commit hour chart uses 79 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (57% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 31/370d · Avg 4.9/day. Peak weekday: Sun (33). Peak month: Dec (79). Commit hour chart uses 80 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (56% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 56 public pull requests across CaLeb-Nguy3n/github-badges-test, CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #194 feat(llvm): support @neyuki/ffi in native builds (open). neyuki-lang/neyuki #181 feat(os): add os.singleInstance for VM and native builds (merged). neyuki-lang/neyuki #180 feat(benchmarks): add VM and native performance benchmark suite (merged). neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (merged)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 56 public pull requests across CaLeb-Nguy3n/github-badges-test, CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #194 feat(llvm): support @neyuki/ffi in native builds (merged). neyuki-lang/neyuki #181 feat(os): add os.singleInstance for VM and native builds (merged). neyuki-lang/neyuki #180 feat(benchmarks): add VM and native performance benchmark suite (merged). neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (merged)"></picture>
 </p>
 
 <p align="center">
