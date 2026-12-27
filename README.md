@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — e301a1a neyuki-lang/neyuki — feat(llvm): support @neyuki/ffi in native builds (#194) (26 Dec 2026 03:28 GMT+7). 8b13433 zaloXpose-releases / main — Open-source zaloXpose v2.1.0 (AGPL-3.0, English README) (24 Dec 2026 21:49 GMT+7). fa51156 mc-shader-bedrock-ed / main — Revise README to simplify content (24 Dec 2026 21:38 GMT+7). d02e918 neyuki / feat/llvm-native-ffi — feat(llvm): support @neyuki/ffi in native builds (24 Dec 2026 18:14 GMT+7). 2e79f03 github-badges-test / main — Merge pull request #2 from CaLeb-Nguy3n/yolo-pr (24 Dec 2026 12:30 GMT+7). 276d4bf github-badges-test / main — docs: update README for YOLO achievement (24 Dec 2026 12:30 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 44dc6a2 neyuki / fix/clippy-rust-1-101 — chore(clippy): move tests module after items in src/lexer.rs (27 Dec 2026 12:34 GMT+7). 18ab6c1 neyuki / fix/nyk-rt-waker-gc-parity — fix(nyk_rt): wire extension waker, fix struct UAF and native parity bugs (27 Dec 2026 12:33 GMT+7). ca76d1c neyuki / fix/ir-opt-soundness — fix(compiler): fix unsound IR value tracking and strength reduction (27 Dec 2026 12:33 GMT+7). e301a1a neyuki / fix/clippy-rust-1-101 — feat(llvm): support @neyuki/ffi in native builds (#194) (26 Dec 2026 03:28 GMT+7). 8b13433 zaloXpose-releases / main — Open-source zaloXpose v2.1.0 (AGPL-3.0, English README) (24 Dec 2026 21:49 GMT+7). fa51156 mc-shader-bedrock-ed / main — Revise README to simplify content (24 Dec 2026 21:38 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 82, PRs 56, Issues 1, Stars 8, Repos 14. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 82, PRs 61, Issues 1, Stars 8, Repos 14. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — Kotlin 50%, Python 10%, Go 9%, C 8%, QML 7%, Other 16%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 32/365d · Avg 4.8/day. Peak weekday: Sun (33). Peak month: Dec (80). Commit hour chart uses 80 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (56% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 33/365d · Avg 4.8/day. Peak weekday: Sun (38). Peak month: Dec (85). Commit hour chart uses 80 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (56% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 56 public pull requests across CaLeb-Nguy3n/github-badges-test, CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #194 feat(llvm): support @neyuki/ffi in native builds (merged). neyuki-lang/neyuki #181 feat(os): add os.singleInstance for VM and native builds (merged). neyuki-lang/neyuki #180 feat(benchmarks): add VM and native performance benchmark suite (merged). neyuki-lang/neyuki #159 feat(llvm): @neyuki/toml, @neyuki/csv and @neyuki/yaml in native builds (merged)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 61 public pull requests across CaLeb-Nguy3n/github-badges-test, CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #197 fix(nyk_rt): wire extension waker, fix struct UAF and native parity bugs (open). neyuki-lang/neyuki #196 fix(compiler): fix unsound IR value tracking and strength reduction (open). neyuki-lang/neyuki #195 chore(clippy): move tests module after items in src/lexer.rs (open). neyuki-lang/neyuki #194 feat(llvm): support @neyuki/ffi in native builds (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 154 (Dec 28, 2025 – Dec 27, 2026). Current streak 1d (Dec 26, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 159 (Dec 28, 2025 – Dec 27, 2026). Current streak 2d (Dec 26 – Dec 27, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="49%" src="profile/cards/project-1-light.svg" alt="neyuki (SCRIPTING LANG) — A Luau-inspired scripting language with exact integers, built-in bigint, HTTP, SQL and UI. Role: Contributor (fork). Stack: Rust, C, Shell. Status: Active beta fork. Repo: 1 stars · pushed 2026-12-24."></picture></a>
+  <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="49%" src="profile/cards/project-1-light.svg" alt="neyuki (SCRIPTING LANG) — A Luau-inspired scripting language with exact integers, built-in bigint, HTTP, SQL and UI. Role: Contributor (fork). Stack: Rust, C, Shell. Status: Active beta fork. Repo: 1 stars · pushed 2026-12-27."></picture></a>
   <a href="https://github.com/CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img align="top" width="49%" src="profile/cards/project-2-light.svg" alt="end4-dots (DOTFILES) — Custom desktop shell dotfiles adapted for Fedora Asahi Remix on Apple Silicon Linux. Role: Maintainer. Stack: QML, Shell, Python, Lua. Status: Public config. Repo: 1 stars · pushed 2026-11-16."></picture></a><br>
   <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-1-action-1-light.svg" alt="neyuki — GitHub"></picture></a><a href="https://neyuki.cc/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-1-action-2-light.svg" alt="neyuki — Website"></picture></a> <a href="https://github.com/CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-2-action-1-light.svg" alt="end4-dots — GitHub"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-2-action-2-light.svg" alt="end4-dots — Preview soon (unavailable)"></picture>
 </p>
