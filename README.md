@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — bedc16b neyuki / fix/sandbox-limits-hardening — fix(security): close sandbox bypasses and execution limit blind spots (29 Dec 2026 10:10 GMT+7). e6e6a61 neyuki / fix/vm-gc-barriers-tforcall — fix(vm,gc): fix incremental GC live-data corruption, write barriers a… (29 Dec 2026 10:03 GMT+7). 08cf4c4 neyuki / fix/profile-o1-depth — fix(profile): track stack depth in O(1) for tail calls and pcall unwinds (29 Dec 2026 10:02 GMT+7). 06f10cd neyuki / fix/app-install-lib-hardening — fix(app,llvm): harden bundle size/symlink checks and target triple va… (29 Dec 2026 09:53 GMT+7). b8f273b neyuki / fix/fs-walk-symlinks — fix(fs): expose isSymlink and skip symlinked directories in fs.walk (29 Dec 2026 09:51 GMT+7). b2285f5 neyuki / fix/install-checksum-fail-closed — fix(install): make SHA256SUMS verification fail-closed (29 Dec 2026 09:51 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 8cdb697 neyuki / feat/llvm-direct-calls — perf(llvm): call known functions directly without arg arrays or ret_buf (30 Dec 2026 05:36 GMT+7). fcdfb00 caleb-portfolio / main — feat: initial editorial portfolio with live neyuki-lang/neyuki GitHub… (30 Dec 2026 01:19 GMT+7). 612423a neyuki / fix/mir-type-soundness — fix(mir,thir): make MIR local and return types sound (30 Dec 2026 00:13 GMT+7). 32db634 neyuki / feat/llvm-direct-calls — fix(repl): handle long-bracket strings and block comments in readline… (29 Dec 2026 23:49 GMT+7). e607d85 neyuki / feat/llvm-direct-calls — fix(install): make SHA256SUMS verification fail-closed (#207) (29 Dec 2026 23:34 GMT+7). 5486de8 neyuki / feat/llvm-direct-calls — fix(app,llvm): harden bundle size/symlink checks and target triple va… (29 Dec 2026 23:34 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 83, PRs 90, Issues 1, Stars 8, Repos 14. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — Kotlin 50%, Python 10%, Go 9%, C 8%, QML 7%, Other 16%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 98, PRs 92, Issues 1, Stars 8, Repos 15. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — Kotlin 49%, Python 10%, Go 10%, C 8%, QML 7%, Other 16%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 35/367d · Avg 5.4/day. Peak weekday: Tue (39). Peak month: Dec (115). Commit hour chart uses 81 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (57% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 35/367d · Avg 5.9/day. Peak weekday: Tue (57). Peak month: Dec (133). Commit hour chart uses 97 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (64% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 90 public pull requests across CaLeb-Nguy3n/github-badges-test, CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #199 fix(security): close sandbox bypasses and execution limit blind spots (open). neyuki-lang/neyuki #203 fix(app,llvm): harden bundle size/symlink checks and target triple validation (open). neyuki-lang/neyuki #211 fix(profile): track stack depth in O(1) for tail calls and pcall unwinds (open). neyuki-lang/neyuki #201 fix(vm,gc): fix incremental GC live-data corruption, write barriers and TForCall (open)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 96 public pull requests across CaLeb-Nguy3n/github-badges-test, CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #216 perf(llvm): call known functions directly without arg arrays or ret_buf (open). neyuki-lang/neyuki #214 fix(mir,thir): make MIR local and return types sound (open). neyuki-lang/neyuki #213 fix(repl): handle long-bracket strings and block comments in readline (merged). neyuki-lang/neyuki #207 fix(install): make SHA256SUMS verification fail-closed (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 189 (Dec 28, 2025 – Dec 29, 2026). Current streak 4d (Dec 26 – Dec 29, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 207 (Dec 28, 2025 – Dec 29, 2026). Current streak 4d (Dec 26 – Dec 29, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
 </p>
 
 <p align="center">
