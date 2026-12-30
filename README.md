@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 4f74053 caleb-portfolio / main — chore: update contact email to calebnguyen_contact@exeguard.click (30 Dec 2026 06:22 GMT+7). 97f1714 neyuki-lang/neyuki — perf(llvm): call known functions directly without arg arrays or ret_buf (#216) (30 Dec 2026 06:14 GMT+7). 8cdb697 neyuki / feat/llvm-direct-calls — perf(llvm): call known functions directly without arg arrays or ret_buf (30 Dec 2026 05:36 GMT+7). fcdfb00 caleb-portfolio / main — feat: initial editorial portfolio with live neyuki-lang/neyuki GitHub… (30 Dec 2026 01:19 GMT+7). 612423a neyuki / fix/mir-type-soundness — fix(mir,thir): make MIR local and return types sound (30 Dec 2026 00:13 GMT+7). 32db634 neyuki / feat/llvm-direct-calls — fix(repl): handle long-bracket strings and block comments in readline… (29 Dec 2026 23:49 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 8303c3b caleb-portfolio / main — fix: re-trigger scroll reveal animations on every scroll pass with ed… (30 Dec 2026 12:54 GMT+7). c20ff43 caleb-portfolio / main — feat: remove particle canvas and craft Apple/Linear-grade smooth moti… (30 Dec 2026 12:33 GMT+7). 17f9a1c caleb-portfolio / main — feat: replace particle portrait with Antigravity-style ambient cursor… (30 Dec 2026 12:22 GMT+7). 3f0a081 caleb-portfolio / main — feat: add interactive glacial Particle Portrait and slow down 5-layer… (30 Dec 2026 12:01 GMT+7). 0de3792 caleb-portfolio / main — feat: split banner emblem into 5 scroll-reactive 3D parallax layers +… (30 Dec 2026 11:46 GMT+7). 4f74053 caleb-portfolio / main — chore: update contact email to calebnguyen_contact@exeguard.click (30 Dec 2026 06:22 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 101, PRs 96, Issues 1, Stars 8, Repos 15. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 106, PRs 96, Issues 1, Stars 8, Repos 15. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — Kotlin 49%, Python 10%, Go 10%, C 8%, QML 7%, Other 16%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 36/368d · Avg 5.9/day. Peak weekday: Tue (57). Peak month: Dec (140). Commit hour chart uses 99 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (63% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 36/368d · Avg 6.1/day. Peak weekday: Tue (57). Peak month: Dec (145). Commit hour chart uses 104 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (60% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 214 (Dec 28, 2025 – Dec 30, 2026). Current streak 5d (Dec 26 – Dec 30, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 219 (Dec 28, 2025 – Dec 30, 2026). Current streak 5d (Dec 26 – Dec 30, 2026). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
 </p>
 
 <p align="center">
