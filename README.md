@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 8303c3b caleb-portfolio / main — fix: re-trigger scroll reveal animations on every scroll pass with ed… (30 Dec 2026 12:54 GMT+7). c20ff43 caleb-portfolio / main — feat: remove particle canvas and craft Apple/Linear-grade smooth moti… (30 Dec 2026 12:33 GMT+7). 17f9a1c caleb-portfolio / main — feat: replace particle portrait with Antigravity-style ambient cursor… (30 Dec 2026 12:22 GMT+7). 3f0a081 caleb-portfolio / main — feat: add interactive glacial Particle Portrait and slow down 5-layer… (30 Dec 2026 12:01 GMT+7). 0de3792 caleb-portfolio / main — feat: split banner emblem into 5 scroll-reactive 3D parallax layers +… (30 Dec 2026 11:46 GMT+7). 4f74053 caleb-portfolio / main — chore: update contact email to calebnguyen_contact@exeguard.click (30 Dec 2026 06:22 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — b0566f3 neyuki-lang/neyuki — fix(mir,thir): make MIR local and return types sound (#214) (01 Jan 2027 23:25 GMT+7). e18a025 neyuki / fix/mir-type-soundness — fix(mir,thir): make MIR local and return types sound (01 Jan 2027 22:13 GMT+7). a02f27d neyuki / main — feat(selfhost): report syntax errors like neyuki compile (#232) (01 Jan 2027 22:00 GMT+7). 8303c3b caleb-portfolio / main — fix: re-trigger scroll reveal animations on every scroll pass with ed… (30 Dec 2026 12:54 GMT+7). c20ff43 caleb-portfolio / main — feat: remove particle canvas and craft Apple/Linear-grade smooth moti… (30 Dec 2026 12:33 GMT+7). 17f9a1c caleb-portfolio / main — feat: replace particle portrait with Antigravity-style ambient cursor… (30 Dec 2026 12:22 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 106, PRs 96, Issues 1, Stars 8, Repos 15. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 107, PRs 97, Issues 1, Stars 8, Repos 15. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — Kotlin 49%, Python 10%, Go 10%, C 8%, QML 7%, Other 16%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 36/370d · Avg 6.1/day. Peak weekday: Tue (57). Peak month: Dec (145). Commit hour chart uses 104 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (60% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 37/370d · Avg 6/day. Peak weekday: Tue (57). Peak month: Dec (145). Commit hour chart uses 105 public commits in Asia/Ho_Chi_Minh; peak hour 21:00 with 15 (60% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 96 public pull requests across CaLeb-Nguy3n/github-badges-test, CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #216 perf(llvm): call known functions directly without arg arrays or ret_buf (merged). neyuki-lang/neyuki #214 fix(mir,thir): make MIR local and return types sound (open). neyuki-lang/neyuki #213 fix(repl): handle long-bracket strings and block comments in readline (merged). neyuki-lang/neyuki #207 fix(install): make SHA256SUMS verification fail-closed (merged)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 97 public pull requests across CaLeb-Nguy3n/github-badges-test, CaLeb-Nguy3n/neyuki, neyuki-lang/neyuki. neyuki-lang/neyuki #214 fix(mir,thir): make MIR local and return types sound (merged). neyuki-lang/neyuki #216 perf(llvm): call known functions directly without arg arrays or ret_buf (merged). neyuki-lang/neyuki #213 fix(repl): handle long-bracket strings and block comments in readline (merged). neyuki-lang/neyuki #207 fix(install): make SHA256SUMS verification fail-closed (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 219 (Dec 28, 2025 – Jan 1, 2027). Current streak 0d (No current streak). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 221 (Dec 28, 2025 – Jan 1, 2027). Current streak 1d (Jan 1, 2027). Longest streak 5d (Nov 19 – Nov 23, 2026)"></picture>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="49%" src="profile/cards/project-1-light.svg" alt="neyuki (SCRIPTING LANG) — A Luau-inspired scripting language with exact integers, built-in bigint, HTTP, SQL and UI. Role: Contributor (fork). Stack: Rust, C, Shell. Status: Active beta fork. Repo: 1 stars · pushed 2026-12-29."></picture></a>
+  <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="49%" src="profile/cards/project-1-light.svg" alt="neyuki (SCRIPTING LANG) — A Luau-inspired scripting language with exact integers, built-in bigint, HTTP, SQL and UI. Role: Contributor (fork). Stack: Rust, C, Shell. Status: Active beta fork. Repo: 1 stars · pushed 2027-01-01."></picture></a>
   <a href="https://github.com/CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img align="top" width="49%" src="profile/cards/project-2-light.svg" alt="end4-dots (DOTFILES) — Custom desktop shell dotfiles adapted for Fedora Asahi Remix on Apple Silicon Linux. Role: Maintainer. Stack: QML, Shell, Python, Lua. Status: Public config. Repo: 1 stars · pushed 2026-11-16."></picture></a><br>
   <a href="https://github.com/CaLeb-Nguy3n/neyuki"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-1-action-1-light.svg" alt="neyuki — GitHub"></picture></a><a href="https://neyuki.cc/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-1-action-2-light.svg" alt="neyuki — Website"></picture></a> <a href="https://github.com/CaLeb-Nguy3n/end4-dots-for-fedora-asahi-remix"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-action-1-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-2-action-1-light.svg" alt="end4-dots — GitHub"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-action-2-dark.svg"><img align="top" width="24.5%" src="profile/cards/project-2-action-2-light.svg" alt="end4-dots — Preview soon (unavailable)"></picture>
 </p>
